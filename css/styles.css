@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* PLACEHOLDERS (patrones reutilizables) */
-.btn-outline-new-s, .btn-outline-new, .btn__cuenta, .btn__merch, .btn {
+.btn-outline-new, .btn__cuenta, .btn__merch, .btn {
   display: inline-block;
   padding: 10px 16px;
   border-radius: 10px;
@@ -735,59 +735,56 @@ section {
     margin-left: 85px;
   }
 }
-.main-surf {
-  background-image: url(../img/img-sobres-copia.png);
-  background-size: contain;
-}
-
-.btn-outline-new-s {
-  margin-left: 105px;
-  color: #0d6efd;
-  background-color: transparent;
-  border: 1px solid #0d6efd;
-  padding: 0.375rem 0.75rem;
-  font-size: 1rem;
-  border-radius: 0.375rem;
-  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
-}
-
-.p__section-s {
-  margin: 5px 0 15px 10px;
-  text-align: center;
-  align-items: center;
+.main__h2 {
   color: aliceblue;
-  text-shadow: 0 0 20px rgba(0, 170, 255, 0.5);
+  text-shadow: 2px 2px black;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
 }
 
-.row--diagonal {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto auto;
-  gap: 32px;
-}
-.row--diagonal > .sobre-1 {
-  grid-column: 1;
-  grid-row: 1;
-}
-.row--diagonal > .sobre2 {
-  grid-column: 2;
-  grid-row: 2;
+#carouselExampleFade,
+#carouselExampleFade .carousel-inner,
+#carouselExampleFade .carousel-item {
+  height: 90vh;
 }
 
-@media (max-width: 767.98px) {
-  .row--diagonal {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
-  }
-  .row--diagonal > .sobre-1 {
-    grid-column: 1;
-    grid-row: 1;
-  }
-  .row--diagonal > .sobre2 {
-    grid-column: 1;
-    grid-row: 2;
-  }
+#carouselExampleFade .carousel-item > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
+
+.carousel-item:nth-child(1) img {
+  object-position: 20% 40%;
+}
+
+.carousel-item:nth-child(2) img {
+  object-position: 40% 38%;
+}
+
+.carousel-item:nth-child(3) img {
+  object-position: 40% 41%;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+.carousel-caption h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+  color: #48e;
+  text-shadow: 0 0 15px #000;
+}
+
+.main-surf {
+  margin-bottom: 75px;
+}
+
 :root {
   --bg: #0b1b2a;
   --card: #102a44;
@@ -1224,7 +1221,7 @@ body {
 }
 
 .footer-bleed {
-  background-color: #317fc0;
+  background-color: #000;
   background-image: url("data:image/svg+xml,%3Csvg width='100' height='20' viewBox='0 0 100 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M21.184 20c.357-.13.72-.264 1.088-.402l1.768-.661C33.64 15.347 39.647 14 50 14c10.271 0 15.362 1.222 24.629 4.928.955.383 1.869.74 2.75 1.072h6.225c-2.51-.73-5.139-1.691-8.233-2.928C65.888 13.278 60.562 12 50 12c-10.626 0-16.855 1.397-26.66 5.063l-1.767.662c-2.475.923-4.66 1.674-6.724 2.275h6.335zm0-20C13.258 2.892 8.077 4 0 4V2c5.744 0 9.951-.574 14.85-2h6.334zM77.38 0C85.239 2.966 90.502 4 100 4V2c-6.842 0-11.386-.542-16.396-2h-6.225zM0 14c8.44 0 13.718-1.21 22.272-4.402l1.768-.661C33.64 5.347 39.647 4 50 4c10.271 0 15.362 1.222 24.629 4.928C84.112 12.722 89.438 14 100 14v-2c-10.271 0-15.362-1.222-24.629-4.928C65.888 3.278 60.562 2 50 2 39.374 2 33.145 3.397 23.34 7.063l-1.767.662C13.223 10.84 8.163 12 0 12v2z' fill='%23ffffff' fill-opacity='0.72' fill-rule='evenodd'/%3E%3C/svg%3E");
   background-repeat: repeat-x;
   background-size: 1690px 340px;
@@ -1236,7 +1233,7 @@ body {
 .footer-bleed .btn-footer {
   align-items: center;
   color: rgb(255, 255, 255);
-  text-shadow: 0 0 8px rgb(3, 3, 3), 0 0 16px rgb(0, 0, 0), 0 0 28px rgb(0, 0, 0);
+  text-shadow: 0 0 8px #48e, 0 0 16px #48e, 0 0 28px #48e;
   padding: 5px;
   border: 1px white solid;
   border-radius: 10px;
@@ -1245,7 +1242,7 @@ body {
 }
 .footer-bleed .links-footer {
   color: rgb(255, 255, 255);
-  text-shadow: 0 0 8px rgb(0, 0, 0), 0 0 16px rgb(0, 0, 0), 0 0 28px rgb(0, 0, 0);
+  text-shadow: 0 0 8px #48e, 0 0 16px #48e, 0 0 28px #48e;
   text-decoration: none;
   width: auto;
   height: 0;
@@ -1256,7 +1253,7 @@ body {
 }
 .footer-bleed footer div {
   color: white;
-  text-shadow: 0 0 8px rgb(0, 0, 0), 0 0 16px rgb(0, 0, 0), 0 0 28px rgb(0, 0, 0);
+  text-shadow: 0 0 8px #48e, 0 0 16px #48e, 0 0 28px #48e;
 }
 .footer-bleed footer div:last-child {
   display: flex;
@@ -1266,6 +1263,10 @@ body {
   list-style: none;
   padding: 0;
   margin: 0 auto;
+}
+
+.copyright {
+  text-shadow: 0 0 8px #48e, 0 0 16px #48e, 0 0 28px #48e;
 }
 
 /* ======================================================
