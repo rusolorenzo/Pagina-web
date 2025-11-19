@@ -27,27 +27,27 @@
   const PRODUCTS = [
     {
       id: "sobre-gtx-1",
-      name: "Sobre M&R Cards Special Surf GTX",
-      price: 5999,
-      img: "../img/Diseño de carta _M&R MDQ_.png"
+      name: "MYRCARDS MDQ – Limited Edition 4-Sticker Set – Handmade Collectible Art from Argentina",
+      price: 22999,
+      img: "../img/stickers1.jpeg"
     },
     {
       id: "sobre-gtx-2",
-      name: "Sobre M&R Cards Special Surf GTX (Edición 2)",
-      price: 5999,
-      img: "../img/img-sobres.png"
+      name: "MYRCARDS MDQ – Surf Guardians World Edition – Set of 8 Art Matchboxes (10×7 cm) + Sticker + Hand-Signed Certificate – No Matches",
+      price: 92999,
+      img: "../img/surfenelmundo1.jpeg"
     },
     {
       id: "sobre-gtx-3",
-      name: "Sobre M&R Cards Special Surf GTX (Frente)",
-      price: 5999,
-      img: "../img/sobres-frente.png"
+      name: "MYRCARDS MDQ – Rustic Edition Dog Surf – Set of 6 Art Matchboxes (10×7 cm) + Sticker + Hand-Signed Certificate – No Matches",
+      price: 92999,
+      img: "../img/perrossurf.jpeg"
     },
     {
       id: "sobre-gtx-4",
-      name: "Carta Combate — Surf Arena",
-      price: 3499,
-      img: "../img/carta-pelea.png"
+      name: "MYRCARDS MDQ Collectible Display Set – Mar del Plata Series – Wooden Board + Art Matchbox (No Matches) + Sticker + Coin + Signed Certificate",
+      price: 189000,
+      img: "../img/pack1.jpeg"
     }
   ];
 
